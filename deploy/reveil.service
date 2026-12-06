@@ -1,0 +1,17 @@
+[Unit]
+Description=Reveil (interface pygame)
+After=network-online.target mpd.service sound.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=__USER__
+WorkingDirectory=__DIR__
+Environment=SDL_VIDEODRIVER=kmsdrm
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/usr/bin/python3 __DIR__/main.py --fullscreen
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

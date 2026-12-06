@@ -1,0 +1,5 @@
+# Pour tester sur PC (sur la Pi, install.sh installe tout avec apt)
+pygame>=2.1
+# optionnels : pilotage de mpd et lecture de la batterie
+python-mpd2
+smbus2

@@ -1,0 +1,54 @@
+{
+  "alarm": {
+    "time": "07:30",
+    "enabled": true,
+    "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri",
+      "sat",
+      "sun"
+    ],
+    "sound": "alarms/default.wav",
+    "volume": 80,
+    "fade_in_seconds": 45,
+    "max_ring_minutes": 20
+  },
+  "snooze_minutes": 9,
+  "volume": 50,
+  "brightness": 100,
+  "night_mode": {
+    "auto": true,
+    "start": "22:30",
+    "end": "07:00",
+    "wake_seconds": 15
+  },
+  "city": {
+    "name": "Bordeaux",
+    "lat": 44.84,
+    "lon": -0.58
+  },
+  "weather_refresh_minutes": 15,
+  "mpd": {
+    "host": "localhost",
+    "port": 6600
+  },
+  "battery": {
+    "enabled": true,
+    "i2c_bus": 1,
+    "address": "0x40",
+    "charging_when_positive": true
+  },
+  "gpio": {
+    "enabled": true,
+    "snooze": 26,
+    "mode": 5,
+    "back": 6,
+    "enc_a": 17,
+    "enc_b": 27,
+    "enc_button": 22,
+    "encoder_invert": false
+  }
+}
